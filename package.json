@@ -1,0 +1,24 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "Lesson Reminder is a Django-based web application designed to help users manage and get reminders for their lessons. It leverages **Django REST Framework** for building APIs, **django-apscheduler** for scheduling reminder jobs, and **django-cors-headers** to handle Cross-Origin Resource Sharing (CORS) for API access.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "ng": "ng"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LavetBen/InternCodel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LavetBen/InternCodel/issues"
+  },
+  "homepage": "https://github.com/LavetBen/InternCodel#readme",
+  "devDependencies": {
+    "@angular/cli": "^20.3.1"
+  }
+}
